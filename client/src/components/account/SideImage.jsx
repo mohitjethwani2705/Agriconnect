@@ -12,7 +12,7 @@ const SideImage = ({ type }) => {
       <div className="absolute inset-0 z-10 bg-gradient-to-t from-green-800 via-transparent to-transparent text-white text-lg md:text-xl lg:text-2xl font-semibold flex items-end justify-end">
         <p className="pl-6 pb-8 md:pb-16 pr-12">
           {type === "seller"
-            ? "Grow Your Farm, Reap Your Rewards with CropConnect"
+            ? "Grow Your Farm, Reap Your Rewards with AgriConnect"
             : "Farm-Fresh Delights Await – Join Us Today!"}
         </p>
       </div>

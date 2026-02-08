@@ -36,7 +36,7 @@ const io = new Server(server);
 
 // Health Check
 app.get("/", (req, res) => {
-  res.send("CropConnect Server is running");
+  res.send("AgriConnect Server is running");
 });
 
 // Routes
